@@ -1,0 +1,1 @@
+Optional offline font: obtain Vazirmatn from https://github.com/rastikerdar/vazirmatn and install locally, or place the variable WOFF2 file here under the exact name Vazirmatn.woff2. No font binary is bundled. Online and fallback font support is built in.

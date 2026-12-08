@@ -1,0 +1,6 @@
+انتشار رایگان روی GitHub — حساب DrAlirezaHakimi
+۱. به https://github.com/new بروید. نام learning-city و حالت Public را انتخاب کنید. README یا License اولیه اضافه نکنید؛ Create repository.
+۲. در مخزن جدید Upload files را انتخاب کنید؛ همه محتویات داخل پوشه LearningCity-v3.1-public را (نه فایل ZIP و نه پوشه والد) با حفظ ساختار بکشید و رها کنید. GitHub برای بارگذاری دسته‌ای محدودیت دارد؛ برای بیش از ۱۰۰ فایل بهتر است GitHub CLI و اسکریپت PUBLISH-GITHUB.ps1 را استفاده کنید.
+۳. Settings > Pages > Deploy from a branch > main > / (root) > Save. پس از استقرار موفق، نشانی نمایش‌داده‌شده را باز و بازی و صوت را امتحان کنید.
+۴. تنها پس از تأیید اجرا، نشانی واقعی مخزن و Pages را به متن انتشار اضافه کنید.
+پیش‌نیاز اسکریپت: Git و GitHub CLI نصب و gh auth login انجام شود. هیچ رمز یا توکنی در فایل نیست. اسکریپت مخزن جدید عمومی می‌سازد؛ اگر نام موجود باشد متوقف می‌شود.

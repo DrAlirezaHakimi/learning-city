@@ -1,0 +1,5 @@
+*.zip
+wordcity-backup*.json
+word-city-progress*.csv
+.DS_Store
+Thumbs.db
